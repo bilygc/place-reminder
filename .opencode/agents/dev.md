@@ -1,8 +1,7 @@
 ---
 description: TDD feature implementation, bug fixing, and refactoring specialist
 mode: subagent
-model: opencode-go/kimi-k2.7-code
-temperature: 0.1
+model: opencode-go/muse-spark-1.3-contributor
 tools:
   # Context gathering (Read-only)
   read: true

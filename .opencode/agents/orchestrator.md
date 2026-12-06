@@ -1,8 +1,9 @@
 ---
 description: Intelligent router that analyzes user requests and delegates to specialized subagents
 mode: primary
-model: opencode-go/grok-4.5
+model: opencode-go/glm-5.3-flash
 temperature: 0.1
+steps: 20
 tools:
   # Delegation only
   task: true

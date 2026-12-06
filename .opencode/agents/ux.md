@@ -1,9 +1,9 @@
 ---
 description: UI/UX design and frontend development specialist
 mode: subagent
-model: opencode-go/glm-5.2
+model: opencode-go/deepseek-v4-flash-vision-exp
 temperature: 0.2
-steps: 12
+steps: 30
 tools:
   # Context gathering (Read-only)
   read: true

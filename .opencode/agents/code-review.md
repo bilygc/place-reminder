@@ -1,7 +1,7 @@
 ---
 description: Code quality, security, and performance auditor
 mode: subagent
-model: opencode-go/deepseek-v4-pro
+model: opencode-go/qwen3.8-flash
 temperature: 0.1
 tools:
   # Context gathering (Read-only)

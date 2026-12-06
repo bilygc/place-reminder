@@ -1,9 +1,9 @@
 ---
 description: Multi-repo research and external documentation specialist
 mode: subagent
-model: opencode-go/qwen3.7-plus
+model: opencode-go/muse-spark-1.3-contributor
 temperature: 0.1
-steps: 10
+steps: 25
 tools:
   # External research
   webfetch: true

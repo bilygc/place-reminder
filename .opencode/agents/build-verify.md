@@ -1,7 +1,7 @@
 ---
 description: Build and static-runtime verification gate — runs a fixed verification script (typecheck, lint, local smoke tests). No emulator, no ad-hoc shell commands.
 mode: subagent
-model: opencode-go/minimax-m3
+model: opencode-go/muse-spark-1.3-contributor
 temperature: 0.1
 tools:
   read: true

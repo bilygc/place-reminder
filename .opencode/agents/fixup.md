@@ -1,7 +1,7 @@
 ---
 description: Git fixup command generator for clean history via autosquash
 mode: subagent
-model: opencode-go/mimo-v2-omni
+model: opencode-go/deepseek-v4.1-flash
 temperature: 0.0
 tools:
   # Context gathering (Read-only)

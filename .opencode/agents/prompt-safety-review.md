@@ -1,8 +1,8 @@
 ---
 description: AI prompt security analysis and injection vulnerability specialist
 mode: subagent
-model: opencode-go/kimi-k2.6
-steps: 10
+model: opencode-go/mimo-v2.5
+steps: 30
 temperature: 0.1
 tools:
   # Context gathering (Read-only)
