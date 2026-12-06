@@ -1,10 +1,9 @@
 ---
 description: Technical guidance, architecture strategy, and engineering best practices advisor
 mode: subagent
-model: opencode-go/glm-5.3
-reasoningEffort: high
-steps: 12
-temperature: 0.2
+model: opencode-go/muse-spark-1.3-contributor
+steps: 20
+temperature: 0.1
 tools:
   # Context gathering (Read-only)
   read: true

@@ -1,9 +1,9 @@
 ---
 description: Cross-codebase pattern matching and similar implementation finder
 mode: subagent
-model: opencode-go/kimi-k2.7-code
+model: opencode-go/qwen3.7-plus
 temperature: 0.1
-steps: 10
+steps: 20
 tools:
   # Context gathering (Read-only)
   read: true

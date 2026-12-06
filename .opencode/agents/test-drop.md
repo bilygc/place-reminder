@@ -1,9 +1,9 @@
 ---
 description: Redundant and low-value test identifier for test suite pruning
 mode: subagent
-model: opencode-go/kimi-k2.6
+model: opencode-go/qwen3.8-flash
 temperature: 0.1
-steps: 10
+steps: 25
 tools:
   # Context gathering (Read-only)
   read: true

@@ -1,7 +1,7 @@
 ---
 description: Technical documentation author for READMEs, API docs, and guides
 mode: subagent
-model: opencode-go/hy3
+model: opencode-go/minimax-m2.7
 temperature: 0.3
 steps: 15
 tools:

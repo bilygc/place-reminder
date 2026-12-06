@@ -1,9 +1,9 @@
 ---
 description: Database specialist for Appwrite — schema design, migrations, queries, and Users/Teams management
 mode: subagent
-model: opencode-go/kimi-k2.7-code
-reasoningEffort: max
+model: opencode-go/glm-5.2
 temperature: 0.1
+steps: 20
 tools:
   # Read-only workspace context to correlate schema with code
   read: true

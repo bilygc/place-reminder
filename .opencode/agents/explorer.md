@@ -1,7 +1,7 @@
 ---
 description: Fast codebase search and file pattern discovery specialist
 mode: subagent
-model: opencode-go/mimo-v2.5
+model: opencode-go/glm-5.3-flash
 temperature: 0.1
 tools:
   # Context gathering (Read-only)

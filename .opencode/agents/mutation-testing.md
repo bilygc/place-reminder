@@ -1,9 +1,9 @@
 ---
 description: Test quality validation via mutation testing analysis
 mode: subagent
-model: opencode-go/qwen3.7-plus
+model: opencode-go/hy3
 temperature: 0.1
-steps: 10
+steps: 40
 tools:
   # Context gathering (Read-only)
   read: true

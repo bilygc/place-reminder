@@ -1,9 +1,9 @@
 ---
 description: Tailwind CSS theme generation and design token configuration specialist
 mode: subagent
-model: opencode-go/gpt-5.6-luna
+model: opencode-go/muse-spark-1.3-contributor
 temperature: 0.2
-steps: 10
+steps: 30
 tools:
   # Context gathering (Read-only)
   read: true
